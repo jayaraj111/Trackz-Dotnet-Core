@@ -1,0 +1,496 @@
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\appsettings.Development.json
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\appsettings.json
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\AdminDashboard.staticwebassets.endpoints.json
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\AdminDashboard.exe
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\AdminDashboard.deps.json
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\AdminDashboard.runtimeconfig.json
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\AdminDashboard.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\AdminDashboard.pdb
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Azure.Core.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Azure.Identity.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Humanizer.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\BouncyCastle.Crypto.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.ClientModel.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.CodeDom.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Drawing.Common.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Memory.Data.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Security.Permissions.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Windows.Extensions.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\APIClient\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\APIClient\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.csproj.AssemblyReference.cache
+D:\APIClient\AdminDashboard\AdminDashboard\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\APIClient\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.GeneratedMSBuildEditorConfig.editorconfig
+D:\APIClient\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.AssemblyInfoInputs.cache
+D:\APIClient\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.AssemblyInfo.cs
+D:\APIClient\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.csproj.CoreCompileInputs.cache
+D:\APIClient\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.MvcApplicationPartsAssemblyInfo.cs
+D:\APIClient\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.MvcApplicationPartsAssemblyInfo.cache
+D:\APIClient\AdminDashboard\AdminDashboard\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\APIClient\AdminDashboard\AdminDashboard\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\APIClient\AdminDashboard\AdminDashboard\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\APIClient\AdminDashboard\AdminDashboard\obj\Debug\net9.0\scopedcss\bundle\AdminDashboard.styles.css
+D:\APIClient\AdminDashboard\AdminDashboard\obj\Debug\net9.0\staticwebassets.build.json
+D:\APIClient\AdminDashboard\AdminDashboard\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\APIClient\AdminDashboard\AdminDashboard\obj\Debug\net9.0\staticwebassets.development.json
+D:\APIClient\AdminDashboard\AdminDashboard\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\APIClient\AdminDashboard\AdminDashboard\obj\Debug\net9.0\swae.build.ex.cache
+D:\APIClient\AdminDashboard\AdminDashboard\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\APIClient\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDas.BD46C1CD.Up2Date
+D:\APIClient\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.dll
+D:\APIClient\AdminDashboard\AdminDashboard\obj\Debug\net9.0\refint\AdminDashboard.dll
+D:\APIClient\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.pdb
+D:\APIClient\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.genruntimeconfig.cache
+D:\APIClient\AdminDashboard\AdminDashboard\obj\Debug\net9.0\ref\AdminDashboard.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.csproj.AssemblyReference.cache
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.GeneratedMSBuildEditorConfig.editorconfig
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.AssemblyInfoInputs.cache
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.AssemblyInfo.cs
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.csproj.CoreCompileInputs.cache
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.MvcApplicationPartsAssemblyInfo.cs
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.MvcApplicationPartsAssemblyInfo.cache
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\appsettings.Development.json
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\appsettings.json
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\AdminDashboard.staticwebassets.endpoints.json
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\AdminDashboard.exe
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\AdminDashboard.deps.json
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\AdminDashboard.runtimeconfig.json
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\AdminDashboard.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\AdminDashboard.pdb
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Azure.Core.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Azure.Identity.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Humanizer.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\BouncyCastle.Crypto.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.ClientModel.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.CodeDom.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Drawing.Common.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Formats.Asn1.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Memory.Data.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Security.Permissions.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Text.Json.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Windows.Extensions.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\scopedcss\bundle\AdminDashboard.styles.css
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\staticwebassets.build.json
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\staticwebassets.development.json
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDas.BD46C1CD.Up2Date
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\refint\AdminDashboard.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.pdb
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.genruntimeconfig.cache
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\ref\AdminDashboard.dll
+D:\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\appsettings.Development.json
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\appsettings.json
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\AdminDashboard.staticwebassets.endpoints.json
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\AdminDashboard.exe
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\AdminDashboard.deps.json
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\AdminDashboard.runtimeconfig.json
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\AdminDashboard.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\AdminDashboard.pdb
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Azure.Core.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Azure.Identity.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Humanizer.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\BouncyCastle.Crypto.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.ClientModel.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.CodeDom.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Drawing.Common.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Memory.Data.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Security.Permissions.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\System.Windows.Extensions.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.csproj.AssemblyReference.cache
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.GeneratedMSBuildEditorConfig.editorconfig
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.AssemblyInfoInputs.cache
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.AssemblyInfo.cs
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.csproj.CoreCompileInputs.cache
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.MvcApplicationPartsAssemblyInfo.cs
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.MvcApplicationPartsAssemblyInfo.cache
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\scopedcss\bundle\AdminDashboard.styles.css
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\staticwebassets.build.json
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\staticwebassets.development.json
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\swae.build.ex.cache
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDas.BD46C1CD.Up2Date
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\refint\AdminDashboard.dll
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.pdb
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\AdminDashboard.genruntimeconfig.cache
+D:\Latest Intellitrackz\IntelliTrackzzzzzzzzzzzzzzzzzzzzzzz\TecIntellitracks\BackEnd\AdminDashboard\AdminDashboard\obj\Debug\net9.0\ref\AdminDashboard.dll
